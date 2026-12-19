@@ -5,8 +5,8 @@
 
   *Building calm, tactile puzzle games and focused utility apps from zero to one.*
 
-  [![Website]([https://shields.io](https://img.shields.io/badge/Web-ZeroWeave-0F172A?style=flat-square))]([https://github.io](https://yejifeng.github.io/zeroweave/))
-  [![Contact]([https://shields.io](https://img.shields.io/badge/Email-zerovex.lab%40icloud.com-38BDF8?style=flat-square&logo=icloud&logoColor=white))](mailto:zerovex.lab@icloud.com)
+  [![Website](https://img.shields.io/badge/Web-ZeroWeave-0F172A?style=flat-square)](https://yejifeng.github.io/zeroweave/)
+  [![Contact](https://img.shields.io/badge/Email-zerovex.lab%40icloud.com-38BDF8?style=flat-square&logo=icloud&logoColor=white)](mailto:zerovex.lab@icloud.com)
 
 </div>
 
